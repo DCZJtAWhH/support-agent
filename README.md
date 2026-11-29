@@ -4,6 +4,11 @@
 
 后端使用 FastAPI、LangChain / LangGraph 和 SQLAlchemy；MySQL 保存业务数据与知识原文，Milvus 提供混合检索，SQLite 保存工作流 checkpoint。聊天、评估与审核页面由同一个应用提供。
 
+## 流程图
+
+- [业务流程图](https://dczjtawhh.github.io/support-agent/customer-service-workflow.html)
+- [技术流程图](https://dczjtawhh.github.io/support-agent/support-agent-technical-workflow.html)
+
 ## 当前能力与边界
 
 - 同会话问题理解、意图分流、历史回载、上下文分层与追加摘要。
