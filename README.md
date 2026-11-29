@@ -86,7 +86,3 @@ uv run poe dev
 - [部署、备份与故障恢复](docs/operations.md)
 - [运行与维护脚本](scripts/README.md)
 - [领域词汇](GLOSSARY.md)、[架构决策](docs/adr/)
-
-历史命名仍可能出现在脚本、数据库、checkpoint 和报告路径中；它们是现有实现使用的标识，使用时保持原名。
-
-评估报告保存在本地 `data/rag-evaluations/`，CLI 评估报告和测试截图保存在 `data/reports/`；整个 `data/` 已被 Git 忽略，生成结果不随仓库分发。新环境没有报告时，评估页展示为空。
